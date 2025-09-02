@@ -21,7 +21,7 @@ export default function Chat() {
 
   const [input, setInput] = useState("");
 
-  const handleSend = (text) => {
+  const handleSend = (text:string) => {
     if (!text) return;
     const newMessages = [...messages, { sender: "user", text }];
 
